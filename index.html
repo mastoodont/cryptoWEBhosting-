@@ -1536,29 +1536,6 @@
           </div>
         </div>
 
-        <div class="diagram-card" style="grid-column:1/-1" aria-labelledby="flow-title">
-          <div id="flow-title" class="diagram-title">Preliminary Screening Workflow</div>
-          <div class="svg-center">
-            <svg class="flow-svg" viewBox="0 0 900 160" role="img" aria-label="Preliminary screening process flow diagram">
-              <rect class="flow-node" x="30" y="20" width="190" height="60" rx="10"></rect>
-              <text class="flow-text" x="125" y="55" text-anchor="middle">Send sample</text>
-              <rect class="flow-node" x="260" y="20" width="190" height="60" rx="10"></rect>
-              <text class="flow-text" x="355" y="55" text-anchor="middle">Verification Analysis</text>
-              <rect class="flow-node" x="490" y="20" width="190" height="60" rx="10"></rect>
-              <text class="flow-text" x="585" y="55" text-anchor="middle">Verification Decision</text>
-              <rect class="flow-node" x="720" y="20" width="150" height="60" rx="10"></rect>
-              <text class="flow-text" x="795" y="55" text-anchor="middle">Seek expert?</text>
-              <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="rgba(255,255,255,0.8)"></path></marker></defs>
-              <line x1="220" y1="50" x2="260" y2="50" stroke="rgba(255,255,255,0.25)" stroke-width="2" marker-end="url(#arrow)"></line>
-              <line x1="450" y1="50" x2="490" y2="50" stroke="rgba(255,255,255,0.25)" stroke-width="2" marker-end="url(#arrow)"></line>
-              <line x1="680" y1="50" x2="720" y2="50" stroke="rgba(255,255,255,0.25)" stroke-width="2" marker-end="url(#arrow)"></line>
-            </svg>
-            <p class="flow-svg-mobile-note">① Send sample → ② Verification Analysis → ③ Decision → ④ Seek expert?</p>
-          </div>
-          <div style="margin-top:10px; color:var(--text-muted); font-size:0.95rem; text-align:center">
-            Our tool covers steps 1–3. Step 4 — engaging a certified forensic document examiner — is always your decision and is strongly recommended for legally significant matters.
-          </div>
-        </div>
       </div>
     </div>
   </section>
@@ -1578,7 +1555,7 @@
           For workflows involving electronically signed PDFs, HandAuth Pro also performs <strong>digital signature validation</strong>: certificate chain validation, OCSP/CRL revocation checking, and PAdES conformance level detection. This is separate from the handwriting-comparison analysis described above and applies specifically to electronic/digital signatures embedded in PDF documents.
         </p>
         <p data-i18n="bg_p3" style="margin-top:20px; padding-top:16px; border-top:1px solid rgba(212,175,55,0.18); font-size:1.05rem; line-height:1.5;">
-        <strong>HandAuth Pro is designed for integration into your existing systems via API</strong> — rather than delivered as a standalone application. For organizations that prefer it, a straightforward file upload → analysis → report workflow is also available, with full control over your data. Contact us to discuss technical feasibility, requirements and timelines.
+        <strong>HandAuth Pro is designed for integration into your existing systems via API</strong> — rather than delivered as a standalone application. Contact us to discuss technical feasibility, requirements and timelines.
         </p>
         <p data-i18n="bg_p4" style="margin-top:12px;color:var(--text-muted); font-size:0.95rem;">
           ⚠ This is general educational background only — not legal advice, and not a substitute for professional forensic examination. For legally binding procedures, always consult a qualified forensic document examiner and appropriate legal professionals.
@@ -2214,7 +2191,7 @@
       bg_p1:'Overview of digital signatures, hashing, and the limits of automated screening vs. classical forensic examination.',
       bg_p2:'Digital signatures and secure hashing can verify that a digital file has not been altered since it was created, and can anchor a scan of a handwritten sample to an auditable record. Automated AI screening, like HandAuth Pro, looks for broad statistical patterns and obvious artifacts. However, <strong>classical forensic examination</strong> by a qualified document examiner goes much further — evaluating stroke order, pen pressure, rhythm, tremor, and microscopic characteristics that automated tools cannot reliably assess. For reports and internal records, HandAuth Pro can produce a signed manifest recording the image hash and basic metadata. This supports file integrity checking, but it is <em>not</em> equivalent to a certified forensic opinion.',
       bg_p2b:'For workflows involving electronically signed PDFs, HandAuth Pro also performs <strong>digital signature validation</strong>: certificate chain validation, OCSP/CRL revocation checking, and PAdES conformance level detection. This is separate from the handwriting-comparison analysis described above and applies specifically to electronic/digital signatures embedded in PDF documents.',
-      bg_p3:'<strong>HandAuth Pro is designed for integration into your existing systems via API</strong> — rather than delivered as a standalone application. For organizations that prefer it, a straightforward file upload → analysis → report workflow is also available, with full control over your data. Contact us to discuss technical feasibility, requirements and timelines.',
+      bg_p3:'<strong>HandAuth Pro is designed for integration into your existing systems via API</strong> — rather than delivered as a standalone application. Contact us to discuss technical feasibility, requirements and timelines.',
       bg_p4:'⚠ This is general educational background only — not legal advice, and not a substitute for professional forensic examination. For legally binding procedures, always consult a qualified forensic document examiner and appropriate legal professionals.',
       // knowledge center
       kc_h2:'Educational Materials & FAQ',
