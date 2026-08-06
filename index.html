@@ -9,7 +9,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@400;600;700&family=Noto+Sans+HK:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@400;600;700&family=Noto+Sans+HK:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+Hebrew:wght@400;600;700&family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
 
   <!-- Structured data for Knowledge Center articles (helps SEO / indexing) -->
   <script type="application/ld+json">
@@ -859,6 +859,25 @@
     html[lang="ar"] .lang-dropdown { right: auto; left: 0; }
     html[lang="ar"] .step-num { right: auto; left: 18px; }
     html[lang="ar"] .step-card h3 { padding-right: 0; padding-left: 44px; }
+    :lang(he) body,
+    :lang(he) h1, :lang(he) h2, :lang(he) h3,
+    :lang(he) p, :lang(he) a, :lang(he) button,
+    :lang(he) input, :lang(he) textarea,
+    :lang(he) label, :lang(he) li, :lang(he) span {
+      font-family: 'Noto Sans Hebrew', 'Arial', sans-serif;
+      line-height: 1.8;
+    }
+    html[lang="he"] { direction: rtl; }
+    html[lang="he"] nav { justify-content: flex-start; }
+    html[lang="he"] .header-inner { flex-direction: row-reverse; }
+    html[lang="he"] .notice-box { text-align: right; }
+    html[lang="he"] .notice-box .notice-title { letter-spacing: 0; text-transform: none; }
+    html[lang="he"] .logo { flex-direction: row-reverse; }
+    html[lang="he"] nav a { margin-left: 0; margin-right: 14px; }
+    html[lang="he"] .lang-switcher { margin-left: 0; margin-right: 12px; }
+    html[lang="he"] .lang-dropdown { right: auto; left: 0; }
+    html[lang="he"] .step-num { right: auto; left: 18px; }
+    html[lang="he"] .step-card h3 { padding-right: 0; padding-left: 44px; }
     :lang(ja) body, :lang(ja) h1, :lang(ja) h2, :lang(ja) h3,
     :lang(ja) p, :lang(ja) a, :lang(ja) button, :lang(ja) input,
     :lang(ja) textarea, :lang(ja) label, :lang(ja) li, :lang(ja) span {
@@ -1194,10 +1213,10 @@
             <span>Italiano</span>
             <span class="lang-native">Italia</span>
           </div>
-          <div class="lang-option" data-lang="cs" role="option" tabindex="0">
-            <span class="lang-flag">🇨🇿</span>
-            <span>Čeština</span>
-            <span class="lang-native">Česko</span>
+          <div class="lang-option" data-lang="he" role="option" tabindex="0">
+            <span class="lang-flag">🇮🇱</span>
+            <span>עברית</span>
+            <span class="lang-native">ישראל</span>
           </div>
           <div class="lang-option" data-lang="nl" role="option" tabindex="0">
             <span class="lang-flag">🇳🇱</span>
@@ -3048,116 +3067,116 @@
       _flag:'🇮🇹', _code:'IT',
     },
 
-    cs: {
-      nav_home:'Domů', nav_features:'Funkce', nav_how:'Jak to funguje',
-      nav_cases:'Případy použití', nav_faq:'FAQ', nav_contact:'Kontakt',
-      nav_terms:'Podmínky', nav_privacy:'Ochrana dat',
-      hero_h1:'Profesionální ověřování rukopisu a analýza podpisů',
-      hero_sub:'HandAuth Pro pomáhá soudním znalcům, právním odborníkům a finančním institucím analyzovat ručně psané podpisy a identifikovat strukturální nesrovnalosti pomocí pokročilé technologie porovnávání rukopisu.',
-      hero_trust:'Navrženo pro podporu expertního hodnocení — nikoli k jeho nahrazení.',
-      notice_title:'⚠ Důležité upozornění',
-      notice_1:'HandAuth Pro poskytuje pouze automatizované <strong>předběžné prověření</strong> ručně psaných podpisů pomocí algoritmů umělé inteligence.',
-      notice_2:'Tento nástroj <strong>nenahrazuje</strong> úplné vyšetření rukopisu certifikovaným soudním znalcem dokumentů nebo grafologem.',
-      notice_3:'Výsledky jsou <strong>pouze orientační</strong> a měly by být použity výhradně k rozhodnutí, zda vyhledat profesionální expertní posouzení.',
-      notice_4:'V případě jakékoli právně významné záležitosti <strong>vždy získejte oficiální expertní stanovisko</strong> od kvalifikovaného specialisty.',
-      hero_save:'Ušetřete čas a zdroje v počáteční fázi — rychle vyhodnoťte, zda podpis zasluhuje další profesionální vyšetřování.',
-      btn_request:'Požádat o demo', btn_contact:'Kontaktovat nás',
+    he: {
+      nav_home:'בית', nav_features:'תכונות', nav_how:'איך זה עובד',
+      nav_cases:'תרחישי שימוש', nav_faq:'שאלות נפוצות', nav_contact:'צור קשר',
+      nav_terms:'תנאים', nav_privacy:'פרטיות',
+      hero_h1:'אימות כתב יד ואנליזת חתימות ברמה מקצועית',
+      hero_sub:'‏HandAuth Pro מסייעת למומחים משפטיים, אנשי מקצוע בתחום המשפט ומוסדות פיננסיים לנתח חתימות בכתב יד ולזהות אי-התאמות מבניות באמצעות טכנולוגיית השוואת כתב יד מתקדמת.',
+      hero_trust:'נבנתה כדי לתמוך בהערכת מומחה — לא להחליף אותה.',
+      notice_title:'⚠ הודעה חשובה',
+      notice_1:'‏HandAuth Pro מספקת אך ורק <strong>סינון ראשוני</strong> אוטומטי של חתימות בכתב יד באמצעות אלגוריתמים של בינה מלאכותית.',
+      notice_2:'כלי זה <strong>אינו מחליף</strong> בדיקת כתב יד מלאה על ידי מומחה מסמכים פורנזי מוסמך או גרפולוג.',
+      notice_3:'התוצאות הן <strong>אינדיקטיביות בלבד</strong> ויש להשתמש בהן רק כדי להחליט אם לפנות להערכת מומחה מקצועית.',
+      notice_4:'בכל עניין בעל משמעות משפטית, <strong>יש לקבל תמיד חוות דעת מומחה רשמית</strong> ממומחה מוסמך.',
+      hero_save:'חסכו זמן ומשאבים בשלב המוקדם — הערכה מהירה האם חתימה מצדיקה בדיקה מקצועית נוספת.',
+      btn_request:'בקשת הדגמה', btn_contact:'צרו איתנו קשר',
       // integration
-      int_h2:'Integrace / Pro vývojáře',
-      int_lead:'HandAuth Pro se poskytuje výhradně jako API — samostatné uživatelské rozhraní neexistuje. Jádro systému je navrženo tak, aby bylo přímo zabudováno do vašich stávajících systémů.',
-      int1_h:'Přístup pouze přes API',
-      int1_p:'Samostatné rozhraní neexistuje — HandAuth Pro funguje výhradně prostřednictvím svého API, navrženého pro integraci do systémů pro správu případů, procesů ověřování dokumentů, workflow KYC a interních právních či finančních nástrojů.',
-      int2_h:'Endpointy poskytované na vyžádání',
-      int2_p:'API endpointy a přihlašovací údaje jsou poskytovány individuálně každému klientovi podle jeho integračních potřeb a očekávaného objemu.',
-      int3_h:'Osobní podpora při integraci',
-      int3_p:'Náš tým spolupracuje přímo s vaším vývojářským týmem na definování struktury požadavků/odpovědí, podporovaných formátů souborů a očekávané propustnosti.',
-      whyfor_h2:'Pro koho je HandAuth Pro určen?',
-      whyfor_lead:'Pomáháme šetřit čas a peníze v první fázi ověřování — před rozhodnutím o angažování certifikovaného soudního znalce.',
-      wf1_h:'Právníci a právní odborníci', wf1_p:'Rychlá počáteční kontrola před investicí do kompletního expertního vyšetření. Pomáhá upřednostňovat případy vyžadující certifikované soudní posouzení.',
-      wf2_h:'Banky, notáři a finanční instituce', wf2_p:'Včasné odhalení zjevných varovných signálů v podpisech před zahájením transakcí vysoké hodnoty nebo ověřováním dokumentů.',
-      wf3_h:'Firmy a personální oddělení', wf3_p:'Předběžné prověření podepsaných interních dokumentů a smluv za účelem označení položek, které mohou vyžadovat další lidské přezkoumání.',
-      wf4_h:'Soukromé osoby', wf4_p:'Pomáhá pochopit, zda podezřelý podpis stojí za odborné vyšetření profesionálním soudním znalcem.',
-      feat_h2:'Funkce předběžného prověření',
-      feat_reminder:'<strong style="color:var(--accent-gold);">Připomínka:</strong> Všechny výsledky HandAuth Pro jsou pouze orientační a předběžné. Jsou určeny k podpoře triážních rozhodnutí — nikoli jako expertní stanoviska, právní důkazy nebo závěry přijatelné u soudu.',
-      feat1_h:'Předběžné hodnocení pravděpodobnosti', feat1_p:'Orientační skóre pravděpodobnosti pro rychlé posouzení, zda podpis vykazuje včasné varovné signály — nikoli definitivní expertní stanovisko.',
-      feat2_h:'Detekce artefaktů nepsaných rukou', feat2_p:'Detekce zjevně nepsaných artefaktů, jako je tištěný text, snímky obrazovky a pravděpodobně synteticky vytvořený obsah — základní varovné indikátory.',
-      feat3_h:'Jednoduché vizuální shrnutí', feat3_p:'Snadno čitelné vizuální shrnutí pro pochopení situace na první pohled a rozhodnutí o dalších krocích — pouze pro interní použití.',
-      feat4_h:'Více referenčních podpisů', feat4_p:'Podpora nahrávání více referenčních podpisů pro zlepšení předběžného porovnávání a snížení zjevných falešně pozitivních výsledků v triáži.',
-      how_h2:'Jak HandAuth Pro funguje',
-      how_lead:'Strukturovaný čtyřfázový proces navržený pro integraci do profesionálních pracovních postupů vyšetřování rukopisu.',
-      step1_h:'Odeslání vzorku', step1_p:'Vzorek rukopisu nebo obrázek dokumentu je odeslán do systému. Soubory nejsou přenášeny na externí servery — pracovní postup zůstává v prostředí řízeném operátorem.',
-      step2_h:'Extrakce charakteristik', step2_p:'Software extrahuje klíčové charakteristiky rukopisu: strukturu tahů, formování písmen, proporce, mezery, body zdvihání pera a zarovnání základní linie.',
-      step3_h:'Komparativní analýza', step3_p:'Pokročilé porovnávací algoritmy analyzují strukturální podobnosti a odchylky mezi odeslaným vzorkem a referenčním materiálem a identifikují grafické nesrovnalosti.',
-      step4_h:'Zpráva o indikátorech', step4_p:'Systém generuje strukturovanou zprávu s analytickými indikátory a skóre pravděpodobnosti — navrženu k podpoře expertní interpretace, nikoli k jejímu nahrazení.',
-      uc_h2:'Případy použití', uc_lead:'HandAuth Pro používají odborníci v kontextech vyžadujících efektivní počáteční prověření.',
-      uc1_h:'Občanské a obchodní spory', uc1_p:'Předhodnocení sporných podpisů ve smlouvách, závětech a listinách před angažováním certifikovaných soudních znalců.',
-      uc2_h:'Bankovní a finanční ověřování', uc2_p:'Prověření podpisů na šecích, bankovních plných mocích a žádostech o úvěr k identifikaci případů vyžadujících důkladné lidské přezkoumání.',
-      uc3_h:'Ověřování notářských dokumentů', uc3_p:'Asistence notářům při předběžném hodnocení konzistence podpisů na důležitých dokumentech.',
-      uc4_h:'Pojišťovací vyšetřování', uc4_p:'Identifikace pohledávek s podezřelými podpisy před formálním vyšetřováním.',
-      uc5_h:'Ověřování v oblasti lidských zdrojů', uc5_p:'Prověření pracovních dokumentů a smluv za účelem označení nesrovnalostí podpisů v personálních záznamech.',
-      uc6_h:'Forenzní výzkum', uc6_p:'Podpora výzkumníků studujících techniky automatizované detekce jako doplněk tradičního soudního přístupu.',
-      cap_h2:'Analytické schopnosti a omezení',
-      cap_lead:'Pochopení toho, co HandAuth Pro může a nemůže dělat, je zásadní pro odpovědné použití.',
-      cap_note:'<strong style="color:var(--accent-gold);">Důležitá poznámka:</strong> HandAuth Pro je nástroj předběžného prověření. Nenahrazuje certifikované soudní vyšetření, neprodukuje závěry přijatelné u soudu a nemůže spolehlivě hodnotit sofistikované padělky vyžadující odborný lidský úsudek.',
-      cap1_h:'Co systém dokáže detekovat', cap1_p:'Zjevně nepsané artefakty (tištěný text, snímky obrazovky). Rozsáhlé statistické anomálie ve struktuře tahů. Hrubé grafické nesrovnalosti mezi odeslanými a referenčními vzorky.',
-      cap2_h:'Co systém nemůže detekovat', cap2_p:'Obratně skryté padělky. Zamaskované písmo od zkušených jedinců. Mikrocharakteristiky vyžadující lidské soudní vyšetření. Závěry přijatelné u soudu nebo certifikovaná expertní stanoviska.',
-      pro_h2:'Navrženo pro profesionální vyšetřování rukopisu',
-      pro_lead:'HandAuth Pro je vyvíjeno s ohledem na požadavky soudních, právních a finančních odborníků.',
-      pro1_h:'Principy soudního vyšetřování', pro1_p:'Vyvinuto na základě zavedených principů soudního vyšetřování rukopisu a profesionálních postupů analýzy dokumentů.',
-      pro2_h:'Design zaměřený na experty', pro2_p:'Navrženo pro asistenci profesionálním vyšetřovatelům dokumentů automatizací opakujících se předběžných úkolů, nikoli pro nahrazení expertního úsudku.',
-      pro3_h:'Právní a vyšetřovací pracovní postupy', pro3_p:'Vhodné pro integraci do právních, vyšetřovacích a compliance pracovních postupů vyžadujících zdokumentovanou analytickou stopu a auditovatelnost.',
-      pro4_h:'Podpisy a ručně psaný text', pro4_p:'Podporuje analýzu jednotlivých podpisů i rozsáhlejších vzorků rukopisu včetně vícestránkových ručně psaných dokumentů.',
-      pro5_h:'Zpracování důvěrných dokumentů', pro5_p:'Systém nepřenáší ani neukládá odeslaný materiál na externe servery. Vhodné pro důvěrná a citlivá prostředí dokumentů.',
-      pro6_h:'Podniková integrace API', pro6_p:'Integrace API je dostupná pro podnikové systémy, jako jsou platformy pro správu dokumentů, prostředí DMS/CRM a institucionální ověřovací pipeline.',
-      pro_disclaimer:'HandAuth Pro poskytuje analytické indikátory k podpoře profesionálního hodnocení. <strong style="color:var(--accent-gold);">Konečné závěry musí vždy vynést kvalifikovaní odborníci na rukopis.</strong>',
-      ins_h2:'Poznatky z předběžného prověření', ins_lead:'Níže uvedené interaktivní grafy ilustrují <em>typy orientačních signálů</em>, které může automatické prověření detekovat — jsou to směrové přehledy, nikoli expertní závěry.',
-      bg_h2:'Kontext: digitální a tradiční metody',
-      bg_lead:'Stručné vzdělávací vysvětlení rozdílu mezi automatizovanými nástroji, kryptografickými metodami a tradičním vyšetřením rukopisu — a proč je lidský expertní přezkum stále nepostradatelný.',
-      bg_p1:'Přehled digitálních podpisů, hashování a automatizovaného prověření ve srovnání s omezeními klasického soudního vyšetření.',
-      bg_p2:'Digitální podpisy a bezpečné hashování mohou ověřit, že digitální soubor nebyl od svého vytvoření změněn, a mohou propojit skeny vzorků rukopisu s ověřitelným záznamem. Automatizované prověření pomocí umělé inteligence, jako je HandAuth Pro, hledá rozsáhlé statistické vzory a zjevné artefakty. Avšak <strong>tradiční soudní vyšetření</strong> kvalifikovaným vyšetřovatelem dokumentů zachází mnohem hlouběji — hodnotí pořadí tahů, tlak pera, rytmus, chvění a mikrocharakteristiky, které automatizované nástroje nemohou spolehlivě posoudit. Pro zprávy a interní správu záznamů může HandAuth Pro generovat manifest podpisů s hashem obrázku a základními metadaty na podporu kontrol integrity souborů, ale to <em>není</em> ekvivalentem certifikovaného soudního stanoviska.',
-      bg_p3:'<strong>HandAuth Pro není cloudová SaaS platforma.</strong> Nabízíme přímý pracovní postup nahrání souboru → analýza → zpráva s plnou kontrolou vašich dat. <strong>Integrace API do vašich systémů je dostupná</strong> na vyžádání a při dostatečném objemu. Kontaktujte nás pro diskusi o technické proveditelnosti, požadavcích a časovém plánu.',
-      bg_p4:'⚠ Jedná se pouze o obecné vzdělávací informace — nikoli právní poradenství ani náhrada profesionálního soudního vyšetření. Pro právně závazné postupy vždy konzultujte kvalifikovaného soudního vyšetřovatele dokumentů a příslušné právní odborníky.',
-      kc_h2:'Vzdělávací materiály a FAQ',
-      kc_lead:'Obecné vzdělávací informace o prověření podpisů, co automatizované nástroje mohou a nemohou detekovat a kdy vyhledat certifikovaného soudního vyšetřovatele dokumentů. <strong>Nic z následujícího nepředstavuje právní poradenství ani expertní závěr.</strong>',
-      kc1_h:'Jak poskytnout dobré vzorky referenčních podpisů', kc1_sub:'Zlepšení kvality vzorků pro předběžné prověření.',
-      kc1_p:'Poskytnutí jasných a konzistentních obrázků referenčních podpisů zlepšuje kvalitu jakékoli předběžné automatické kontroly. Pořiďte ploché, dobře osvětlené skeny bez stínů a vyhněte se oříznutí tahů pera. Lepší vstup vede k smysluplnějším předběžným signálům.',
-      kc2_h:'Porozumění skóre předběžného prověření', kc2_sub:'Co znamená orientační výstup pravděpodobnosti — a co neznamená.',
-      kc2_p:'Skóre automatického prověření jsou <em>pouze orientační</em>. Nízké rizikové skóre nepotvrzuje autenticitu; vysoké rizikové skóre nedokazuje padělání. Skóre naznačují, které případy mohou zasluhovat další pozornost a profesionální přezkum. Vždy zacházejte s automatickými výstupy jako s triážními signály, nikdy jako se závěry.',
-      kc3_h:'Co automatizované nástroje mohou detekovat — a jejich omezení', kc3_sub:'Indikátory, vizualizace a důležitá upozornění.',
-      kc3_p:'Automatizované prověření pomocí umělé inteligence může označit zjevně nepsané artefakty a rozsáhlé statistické anomálie. Avšak jemné sofistikované padělky a mnoho hraničních případů vyžaduje zkušený lidský úsudek. Vizualizace a heuristická skóre jsou didaktické pomůcky — nepředstavují soudní analýzu.',
-      kc4_h:'Kdy bych měl angažovat certifikovaného soudního vyšetřovatele dokumentů?', kc4_sub:'Pochopení kdy předběžné prověření nestačí.',
-      kc4_p:'Vždy byste měli kontaktovat certifikovaného soudního vyšetřovatele dokumentů, pokud: záležitost zahrnuje soudní řízení, smlouvy, dědictví, obvinění z podvodu nebo dodržování předpisů; pokud předběžné prověření přinese hraniční nebo podezřelé výsledky; nebo pokud jsou důsledky chyby závažné.',
-      kc5_h:'Proč kvalita obrazu ovlivňuje předběžné prověření', kc5_sub:'Lepší vstup, spolehlivější včasné signály.',
-      kc5_p:'Ostré skeny ve vysokém rozlišení pomáhají snižovat falešně pozitivní výsledky v automatickém prověření. Rozmazané nebo silně komprimované obrázky omezují to, co algoritmus dokáže detekovat. Zlepšení kvality snímání vám poskytne smysluplnější předběžné signály.',
-      kc_warn:'⚠ Jedná se pouze o obecné vzdělávací informace. Žádné právní poradenství ani expertní závěry.',
-      kc_summary_sub:'Klíčový závěr ze všeho výše uvedeného.',
-      kc_summary_p:'Předběžné prověření pomocí umělé inteligence je cenným prvním krokem, který může ušetřit čas a náklady označením případů zasluhujících další vyšetřování. Má však skutečná omezení: automatizované nástroje nemohou spolehlivě hodnotit sofistikované padělky a nemohou produkovat závěry přijatelné u soudu. Vždy doplňte předběžné prověření profesionálním lidským přezkumem v případě záležitostí s právním, finančním nebo reputačním rizikem.',
-      kc_summary_warn:'⚠ Všechny články v této sekci jsou pouze obecné vzdělávací materiály — žádné právní poradenství ani odborné soudní závěry. V právně významných záležitostech konzultujte certifikovaného soudního vyšetřovatele dokumentů a kvalifikovaného právního poradce.',
-      faq_h2:'Často kladené otázky',
-      faq_lead:'Otázky, které právní, soudní a finanční odborníci běžně kladou při hodnocení HandAuth Pro.',
-      faq1_q:'Jaké typy dokumentů lze analyzovat?', faq1_a:'HandAuth Pro podporuje širokou škálu typů dokumentů obsahujících ručně psaný materiál — včetně smluv, závětí, bankovních plných mocí, pojišťovacích pohledávek, prohlášení o totožnosti a dalších podepsaných dokumentů.',
-      faq2_q:'Je HandAuth Pro vhodný pro soudní znalce rukopisu?', faq2_a:'Ano. HandAuth Pro je navrženo k doplnění pracovního postupu kvalifikovaných soudních vyšetřovatelů dokumentů tím, že zpracovává předběžné prověření a extrakci metrik, což odborníkům umožňuje soustředit čas na případy vyžadující expertní úsudek.',
-      faq3_q:'Může systém fungovat v zabezpečených nebo vzdušných prostředích?', faq3_a:'HandAuth Pro není cloudová SaaS platforma. Systém funguje lokálně a nepřenáší data dokumentů na externí servery. Nasazení v zabezpečených, omezených nebo vzdušných prostředích je možné.',
-      faq4_q:'Je integrace API dostupná pro podnikové systémy?', faq4_a:'Integrace API je dostupná na vyžádání pro organizace s dostatečným objemem a vhodnými případy použití — včetně bank, právnických kanceláří, pojišťoven a podnikových systémů správy dokumentů.',
-      faq5_q:'Jsou analytické výsledky přijatelné jako soudní důkaz?', faq5_a:'Ne. Analytické indikátory generované HandAuth Pro jsou předběžné a určeny pouze pro interní triážní použití. Nepředstavují certifikovaná soudní stanoviska a nejsou vhodné jako samostatný důkaz přijatelný u soudu.',
-      faq6_q:'Jaké formáty souborů jsou přijímány?', faq6_a:'Systém přijímá naskenované obrázky dokumentů ve standardních formátech, včetně JPEG, PNG, TIFF a PDF. Pro optimální výsledky analýzy se doporučují skeny ve vysokém rozlišení (300 DPI nebo více).',
-      cta_h2:'Požádat o demo', cta_lead:'Podívejte se, jak HandAuth Pro podporuje profesionální porovnávání rukopisu a vyšetřování dokumentů. Provedeme vás funkcemi systému a probereme, jak se hodí k vašemu konkrétnímu pracovnímu postupu.',
-      cta_pt1:'Prohlídka hlavních analytických funkcí', cta_pt2:'Možnosti integrace a nasazení', cta_pt3:'Hodnocení kompatibility pracovního postupu',
-      cta_note:'HandAuth Pro poskytuje analytické indikátory k podpoře profesionálního hodnocení. Konečné závěry musí vždy vynést kvalifikovaní odborníci na rukopis.',
-      con_h2:'Požádat o předběžné prověření',
-      con_disc_title:'⚠ Přečtěte si toto před odesláním',
-      con_disc_body:'HandAuth Pro poskytuje výhradně <strong>předběžné automatické prověření</strong>. Výsledky jsou <strong>orientační a určeny pouze pro interní triáž</strong>. Nepředstavují odbornou soudní analýzu, nejsou přijatelné u soudu a nenahrazují stanovisko certifikovaného soudního vyšetřovatele dokumentů nebo grafologa.',
-      con_lead:'Stručně popište svou situaci a přiložte nebo odkazujte své soubory podpisů. Poskytneme předběžný přehled, který vám pomůže rozhodnout o dalších krocích.',
-      lbl_name:'Celé jméno', lbl_org:'Organizace (nepovinné)', lbl_email:'Vaše e-mailová adresa', lbl_phone:'Telefon (nepovinné)', lbl_msg:'Stručný popis vaší situace',
-      chk_terms:'Souhlasím s <a href="https://privacyterms.io/view/ZZT4xTsc-E0FgtAUS-K8fS2C" target="_blank" rel="noopener">Podmínkami použití</a>',
-      chk_privacy:'Přečetl(a) jsem si <a href="https://privacyterms.io/view/vp0ucvM8-O833vpkn-RCXmYa" target="_blank" rel="noopener">Zásady ochrany osobních údajů</a>',
-      chk_disclaimer:'Chápu, že HandAuth Pro poskytuje <strong>pouze předběžnou automatickou analýzu</strong> a že výsledky jsou pouze orientační — nikoli odborné soudní stanovisko ani vhodné jako právní důkaz bez certifikovaného expertního posouzení.',
-      btn_send:'Odeslat',
-      footer_tagline:'Profesionální ověřování rukopisu a analýza podpisů',
-      footer_disc:'⚠ <strong style="color:#d8e2f0;">Upozornění:</strong> HandAuth Pro je pouze nástroj předběžného automatického prověření. Všechny výstupy jsou orientační a určeny pro interní triáž. Nejsou to <strong>odborná soudní stanoviska</strong>, nejsou <strong>přijatelná u soudu</strong> a <strong>nenahrazují</strong> vyšetření certifikovaného soudního vyšetřovatele dokumentů nebo grafologa. Pro právně významné záležitosti vždy vyžadujte kvalifikovaný profesionální přezkum.',
-      footer_copy:'© 2026 HandAuth Pro — Všechna práva vyhrazena',
-      footer_dl:'Stáhnout ukázkový přehled',
-      _flag:'🇨🇿', _code:'CS',
+      int_h2:'שילוב מערכות / למפתחים',
+      int_lead:'‏HandAuth Pro מסופקת אך ורק כ-API — אין ממשק משתמש עצמאי. ליבת המערכת תוכננה לשילוב ישיר במערכות הקיימות שלכם.',
+      int1_h:'גישה דרך API בלבד',
+      int1_p:'אין ממשק עצמאי — HandAuth Pro פועלת אך ורק דרך ה-API שלה, שתוכנן לשילוב במערכות ניהול תיקים, תהליכי אימות מסמכים, זרימות עבודה של הכרת הלקוח (KYC) וכלים משפטיים או פיננסיים פנימיים.',
+      int2_h:'נקודות קצה מסופקות לפי בקשה',
+      int2_p:'נקודות הקצה של ה-API ופרטי ההתחברות מסופקים באופן פרטני לכל לקוח בהתאם לצרכי השילוב ולנפח הצפוי.',
+      int3_h:'ליווי אישי בתהליך השילוב',
+      int3_p:'הצוות שלנו עובד ישירות עם צוות הפיתוח שלכם כדי להגדיר את מבנה הבקשות/התגובות, פורמטי הקבצים הנתמכים והתפוקה הצפויה.',
+      whyfor_h2:'למי מיועדת HandAuth Pro?',
+      whyfor_lead:'אנחנו עוזרים לחסוך זמן וכסף בשלב האימות הראשוני — לפני קבלת ההחלטה להעסיק מומחה מסמכים פורנזי מוסמך.',
+      wf1_h:'עורכי דין ואנשי מקצוע משפטיים', wf1_p:'בדיקה ראשונית מהירה לפני השקעה בבדיקת מומחה מלאה. מסייעת לתעדף מקרים המצריכים הערכה פורנזית מוסמכת.',
+      wf2_h:'בנקים, נוטריונים ומוסדות פיננסיים', wf2_p:'זיהוי מוקדם של סימני אזהרה בולטים בחתימות לפני יציאה לעסקאות בעלות ערך גבוה או אימות מסמכים.',
+      wf3_h:'חברות ומחלקות משאבי אנוש', wf3_p:'סינון ראשוני של מסמכים פנימיים חתומים והסכמים לשם סימון פריטים העשויים לדרוש בדיקה אנושית נוספת.',
+      wf4_h:'אנשים פרטיים', wf4_p:'מסייע להבין האם חתימה חשודה מצדיקה בדיקה מקצועית על ידי מומחה מסמכים פורנזי.',
+      feat_h2:'תכונות הסינון הראשוני',
+      feat_reminder:'<strong style="color:var(--accent-gold);">תזכורת:</strong> כל תוצאות HandAuth Pro הן אינדיקטיביות וראשוניות בלבד. הן נועדו לתמוך בהחלטות מיון — לא לשמש כחוות דעת מומחה, ראיה משפטית או ממצא קביל בבית משפט.',
+      feat1_h:'הערכת סבירות ראשונית', feat1_p:'ציון סבירות אינדיקטיבי להערכה מהירה האם חתימה מציגה סימני אזהרה מוקדמים — לא חוות דעת מומחה סופית.',
+      feat2_h:'זיהוי סממנים שאינם בכתב יד', feat2_p:'זיהוי סממנים ברורים שאינם כתובים ביד, כגון טקסט מודפס, צילומי מסך ותוכן שנוצר ככל הנראה באופן סינתטי — אינדיקטורים בסיסיים לאזהרה.',
+      feat3_h:'סיכום חזותי פשוט', feat3_p:'סיכום חזותי קריא להבנת המצב במבט חטוף ולקבלת החלטה לגבי הצעדים הבאים — לשימוש פנימי בלבד.',
+      feat4_h:'מספר חתימות ייחוס', feat4_p:'תמיכה בהעלאת מספר חתימות ייחוס לשיפור ההשוואה הראשונית ולצמצום תוצאות שגויות בולטות בתהליך המיון.',
+      how_h2:'איך HandAuth Pro עובדת',
+      how_lead:'תהליך מובנה בארבעה שלבים שתוכנן לשילוב בזרימות עבודה מקצועיות של בדיקת כתב יד.',
+      step1_h:'העלאת דוגמה', step1_p:'דוגמת כתב יד או תמונת מסמך נשלחת למערכת. הקבצים אינם מועברים לשרתים חיצוניים — זרימת העבודה נשארת בסביבה בשליטת המפעיל.',
+      step2_h:'חילוץ מאפיינים', step2_p:'התוכנה מחלצת מאפייני כתב יד מרכזיים: מבנה קווי הכתיבה, צורת האותיות, פרופורציות, רווחים, נקודות הרמת העט ויישור קו הבסיס.',
+      step3_h:'ניתוח השוואתי', step3_p:'אלגוריתמי השוואה מתקדמים מנתחים דמיון וסטיות מבניות בין הדוגמה שהוגשה לחומר הייחוס, ומזהים אי-התאמות גרפיות.',
+      step4_h:'דוח אינדיקטורים', step4_p:'המערכת מפיקה דוח מובנה עם אינדיקטורים אנליטיים וציוני סבירות — שנועד לתמוך בפרשנות מומחה, לא להחליף אותה.',
+      uc_h2:'תרחישי שימוש', uc_lead:'‏HandAuth Pro נמצאת בשימוש אנשי מקצוע בהקשרים המחייבים סינון ראשוני יעיל.',
+      uc1_h:'סכסוכים אזרחיים ומסחריים', uc1_p:'הערכה מוקדמת של חתימות שנויות במחלוקת בחוזים, צוואות ומסמכים לפני העסקת מומחים פורנזיים מוסמכים.',
+      uc2_h:'אימות בנקאי ופיננסי', uc2_p:'סינון חתימות על המחאות, ייפויי כוח בנקאיים ובקשות אשראי לזיהוי מקרים המצריכים בדיקה אנושית יסודית.',
+      uc3_h:'אימות מסמכים נוטריוניים', uc3_p:'סיוע לנוטריונים בהערכה ראשונית של עקביות חתימות במסמכים חשובים.',
+      uc4_h:'חקירות ביטוח', uc4_p:'זיהוי תביעות עם חתימות חשודות לפני חקירה פורמלית.',
+      uc5_h:'אימות בתחום משאבי אנוש', uc5_p:'סינון מסמכי העסקה והסכמים לשם סימון אי-התאמות בחתימות ברשומות כוח האדם.',
+      uc6_h:'מחקר פורנזי', uc6_p:'תמיכה בחוקרים הבוחנים שיטות זיהוי אוטומטיות כתוספת לגישה הפורנזית המסורתית.',
+      cap_h2:'יכולות אנליטיות ומגבלות',
+      cap_lead:'הבנת מה HandAuth Pro יכולה ואינה יכולה לעשות היא חיונית לשימוש אחראי.',
+      cap_note:'<strong style="color:var(--accent-gold);">הערה חשובה:</strong> HandAuth Pro הוא כלי סינון ראשוני. הוא אינו מחליף בדיקה פורנזית מוסמכת, אינו מפיק ממצאים קבילים בבית משפט ואינו יכול להעריך באופן אמין זיופים מתוחכמים המחייבים שיקול דעת אנושי מומחה.',
+      cap1_h:'מה המערכת יכולה לזהות', cap1_p:'סממנים ברורים שאינם כתובים ביד (טקסט מודפס, צילומי מסך). חריגות סטטיסטיות רחבות במבנה קווי הכתיבה. אי-התאמות גרפיות גסות בין הדוגמה שהוגשה לחומר הייחוס.',
+      cap2_h:'מה המערכת אינה יכולה לזהות', cap2_p:'זיופים מוסתרים בכישרון. הסוואת כתב על ידי אנשים מנוסים. מיקרו-מאפיינים המחייבים בדיקה משפטית אנושית. ממצאים קבילים בבית משפט או חוות דעת מומחה מוסמכות.',
+      pro_h2:'נבנתה עבור בדיקת כתב יד מקצועית',
+      pro_lead:'‏HandAuth Pro מפותחת מתוך התחשבות בדרישות מומחים פורנזיים, משפטיים ופיננסיים.',
+      pro1_h:'עקרונות בדיקה פורנזית', pro1_p:'פותחה על בסיס עקרונות מבוססים של בדיקת כתב יד פורנזית ונהלים מקצועיים לניתוח מסמכים.',
+      pro2_h:'עיצוב ממוקד מומחים', pro2_p:'תוכננה לסייע לבודקי מסמכים מקצועיים על ידי אוטומציה של משימות ראשוניות חוזרות, לא כדי להחליף שיקול דעת מומחה.',
+      pro3_h:'זרימות עבודה משפטיות וחקירתיות', pro3_p:'מתאימה לשילוב בזרימות עבודה משפטיות, חקירתיות ותאימות רגולטורית המחייבות עקבות אנליטיים מתועדים ויכולת ביקורת.',
+      pro4_h:'חתימות וטקסט כתוב ביד', pro4_p:'תומכת בניתוח חתימות בודדות וכן דוגמאות כתב יד נרחבות יותר, לרבות מסמכים כתובים ביד בני מספר עמודים.',
+      pro5_h:'טיפול במסמכים חסויים', pro5_p:'המערכת אינה מעבירה או שומרת את החומר שהוגש בשרתים חיצוניים. מתאימה לסביבות מסמכים חסויות ורגישות.',
+      pro6_h:'שילוב API ארגוני', pro6_p:'שילוב API זמין למערכות ארגוניות, כגון פלטפורמות ניהול מסמכים, סביבות DMS/CRM וצינורות אימות מוסדיים.',
+      pro_disclaimer:'‏HandAuth Pro מספקת אינדיקטורים אנליטיים לתמיכה בהערכה מקצועית. <strong style="color:var(--accent-gold);">ממצאים סופיים חייבים תמיד להיקבע על ידי מומחי כתב יד מוסמכים.</strong>',
+      ins_h2:'תובנות מהסינון הראשוני', ins_lead:'התרשימים האינטראקטיביים שלהלן ממחישים <em>סוגים של אותות אינדיקטיביים</em> שסינון אוטומטי עשוי לזהות — אלו סקירות כיווניות, לא מסקנות מומחה.',
+      bg_h2:'רקע: שיטות דיגיטליות מול מסורתיות',
+      bg_lead:'הסבר חינוכי תמציתי על ההבדל בין כלים אוטומטיים, שיטות קריפטוגרפיות ובדיקת כתב יד מסורתית — ומדוע בדיקת מומחה אנושית עדיין הכרחית.',
+      bg_p1:'סקירה של חתימות דיגיטליות, גיבוב (hashing) וסינון אוטומטי, לעומת המגבלות של בדיקה פורנזית קלאסית.',
+      bg_p2:'חתימות דיגיטליות וגיבוב מאובטח יכולים לאמת שקובץ דיגיטלי לא שונה מאז יצירתו, ויכולים לקשר סריקות של דוגמאות כתב יד לרשומה שניתנת לאימות. סינון אוטומטי מבוסס בינה מלאכותית, כמו HandAuth Pro, מחפש דפוסים סטטיסטיים רחבים וסממנים ברורים. עם זאת, <strong>בדיקה פורנזית מסורתית</strong> על ידי בודק מסמכים מוסמך מעמיקה הרבה יותר — היא מעריכה סדר קווי כתיבה, לחץ העט, קצב, רעד ומיקרו-מאפיינים שכלים אוטומטיים אינם יכולים להעריך באופן אמין. לצורכי דיווח וניהול רשומות פנימי, HandAuth Pro יכולה להפיק מניפסט חתימות עם גיבוב תמונה ומטא-נתונים בסיסיים לתמיכה בבדיקות שלמות קבצים, אך זה <em>אינו</em> שקול לחוות דעת פורנזית מוסמכת.',
+      bg_p3:'<strong>‏HandAuth Pro אינה פלטפורמת SaaS מבוססת ענן.</strong> אנו מציעים זרימת עבודה ישירה של העלאת קובץ ← ניתוח ← דוח, עם שליטה מלאה על הנתונים שלכם. <strong>שילוב API במערכות שלכם זמין</strong> לפי בקשה ובהיקף מספיק. צרו איתנו קשר כדי לדון בהיתכנות טכנית, בדרישות ובלוחות זמנים.',
+      bg_p4:'⚠ מדובר במידע חינוכי כללי בלבד — לא ייעוץ משפטי ולא תחליף לבדיקה פורנזית מקצועית. עבור הליכים מחייבים מבחינה משפטית, יש להיוועץ תמיד בבודק מסמכים פורנזי מוסמך ובאנשי מקצוע משפטיים מתאימים.',
+      kc_h2:'חומרי הדרכה ושאלות נפוצות',
+      kc_lead:'מידע חינוכי כללי על סינון חתימות, מה כלים אוטומטיים יכולים ואינם יכולים לזהות, ומתי לפנות לבודק מסמכים פורנזי מוסמך. <strong>שום דבר מהאמור להלן אינו מהווה ייעוץ משפטי או מסקנת מומחה.</strong>',
+      kc1_h:'איך לספק דוגמאות חתימת ייחוס טובות', kc1_sub:'שיפור איכות הדוגמאות לסינון ראשוני.',
+      kc1_p:'אספקת תמונות חתימת ייחוס ברורות ועקביות משפרת את איכות כל בדיקה אוטומטית ראשונית. צלמו סריקות שטוחות ומוארות היטב ללא צללים, והימנעו מחיתוך קווי עט. קלט טוב יותר מוביל לאותות ראשוניים משמעותיים יותר.',
+      kc2_h:'הבנת ציוני הסינון הראשוני', kc2_sub:'מה משמעות תפוקת סבירות אינדיקטיבית — ומה לא.',
+      kc2_p:'ציוני הסינון האוטומטי הם <em>אינדיקטיביים בלבד</em>. ציון סיכון נמוך אינו מאשר אותנטיות; ציון סיכון גבוה אינו מוכיח זיוף. הציונים מצביעים אילו מקרים עשויים להצדיק תשומת לב נוספת ובדיקה מקצועית. תמיד יש להתייחס לתפוקות אוטומטיות כאל אותות מיון, לעולם לא כמסקנות.',
+      kc3_h:'מה כלים אוטומטיים יכולים לזהות — והמגבלות שלהם', kc3_sub:'אינדיקטורים, הדמיות ואזהרות חשובות.',
+      kc3_p:'סינון אוטומטי מבוסס בינה מלאכותית יכול לסמן סממנים ברורים שאינם כתובים ביד וחריגות סטטיסטיות רחבות. עם זאת, זיופים מתוחכמים ועדינים ומקרי גבול רבים דורשים שיקול דעת אנושי מנוסה. הדמיות וציונים היוריסטיים הם כלי עזר דידקטיים — הם אינם מהווים ניתוח פורנזי.',
+      kc4_h:'מתי עליי להעסיק בודק מסמכים פורנזי מוסמך?', kc4_sub:'הבנה מתי סינון ראשוני אינו מספיק.',
+      kc4_p:'עליכם תמיד לפנות לבודק מסמכים פורנזי מוסמך כאשר: העניין כרוך בהליכים משפטיים, חוזים, ירושות, האשמות הונאה או ציות רגולטורי; כאשר הסינון הראשוני מניב תוצאות גבוליות או חשודות; או כאשר ההשלכות של טעות משמעותיות.',
+      kc5_h:'מדוע איכות התמונה משפיעה על הסינון הראשוני', kc5_sub:'קלט טוב יותר, אותות מוקדמים אמינים יותר.',
+      kc5_p:'סריקות חדות ברזולוציה גבוהה מסייעות לצמצם תוצאות שגויות בסינון האוטומטי. תמונות מטושטשות או דחוסות מאוד מגבילות את מה שהאלגוריתם יכול לזהות. שיפור איכות הצילום מספק אותות ראשוניים משמעותיים יותר.',
+      kc_warn:'⚠ מדובר במידע חינוכי כללי בלבד. אין כאן ייעוץ משפטי או מסקנות מומחה.',
+      kc_summary_sub:'התובנה המרכזית מכל האמור לעיל.',
+      kc_summary_p:'סינון ראשוני מבוסס בינה מלאכותית הוא צעד ראשון בעל ערך שיכול לחסוך זמן ועלויות על ידי סימון מקרים המצדיקים בדיקה נוספת. עם זאת, יש לו מגבלות של ממש: כלים אוטומטיים אינם יכולים להעריך באופן אמין זיופים מתוחכמים ואינם יכולים להפיק ממצאים קבילים בבית משפט. השלימו תמיד סינון ראשוני בבדיקה אנושית מקצועית בכל עניין הכרוך בסיכון משפטי, פיננסי או תדמיתי.',
+      kc_summary_warn:'⚠ כל המאמרים במדור זה הם חומר חינוכי כללי בלבד — לא ייעוץ משפטי ולא מסקנות מומחה פורנזי. בעניינים בעלי משמעות משפטית, יש להיוועץ בבודק מסמכים פורנזי מוסמך וביועץ משפטי מוסמך.',
+      faq_h2:'שאלות נפוצות',
+      faq_lead:'שאלות שאנשי מקצוע משפטיים, פורנזיים ופיננסיים שואלים לרוב בעת הערכת HandAuth Pro.',
+      faq1_q:'אילו סוגי מסמכים ניתן לנתח?', faq1_a:'‏HandAuth Pro תומכת במגוון רחב של סוגי מסמכים הכוללים חומר כתוב ביד — לרבות חוזים, צוואות, ייפויי כוח בנקאיים, תביעות ביטוח, הצהרות זהות ומסמכים חתומים נוספים.',
+      faq2_q:'האם HandAuth Pro מתאימה למומחי כתב יד פורנזיים?', faq2_a:'כן. HandAuth Pro תוכננה להשלים את זרימת העבודה של בודקי מסמכים פורנזיים מוסמכים על ידי טיפול בסינון ראשוני וחילוץ מדדים, המאפשרים למומחים להתמקד בזמנם במקרים המחייבים שיקול דעת מומחה.',
+      faq3_q:'האם המערכת יכולה לפעול בסביבות מאובטחות או מבודדות רשת?', faq3_a:'‏HandAuth Pro אינה פלטפורמת SaaS מבוססת ענן. המערכת פועלת באופן מקומי ואינה מעבירה נתוני מסמכים לשרתים חיצוניים. פריסה בסביבות מאובטחות, מוגבלות או מבודדות רשת אפשרית.',
+      faq4_q:'האם שילוב API זמין למערכות ארגוניות?', faq4_a:'שילוב API זמין לפי בקשה עבור ארגונים בעלי היקף מספיק ותרחישי שימוש מתאימים — לרבות בנקים, משרדי עורכי דין, חברות ביטוח ומערכות ניהול מסמכים ארגוניות.',
+      faq5_q:'האם התוצאות האנליטיות קבילות כראיה בבית משפט?', faq5_a:'לא. האינדיקטורים האנליטיים המופקים על ידי HandAuth Pro הם ראשוניים ומיועדים לשימוש מיון פנימי בלבד. הם אינם מהווים חוות דעת פורנזית מוסמכת ואינם מתאימים כראיה עצמאית קבילה בבית משפט.',
+      faq6_q:'אילו פורמטי קבצים מתקבלים?', faq6_a:'המערכת מקבלת תמונות סרוקות של מסמכים בפורמטים סטנדרטיים, לרבות JPEG, PNG, TIFF ו-PDF. מומלצות סריקות ברזולוציה גבוהה (300 DPI לפחות) לתוצאות ניתוח מיטביות.',
+      cta_h2:'בקשת הדגמה', cta_lead:'גלו כיצד HandAuth Pro תומכת בהשוואת כתב יד מקצועית ובבדיקת מסמכים. נדריך אתכם דרך תכונות המערכת ונדון כיצד היא מתאימה לזרימת העבודה הספציפית שלכם.',
+      cta_pt1:'סיור בתכונות הניתוח המרכזיות', cta_pt2:'אפשרויות שילוב ופריסה', cta_pt3:'הערכת התאמה לזרימת עבודה',
+      cta_note:'‏HandAuth Pro מספקת אינדיקטורים אנליטיים לתמיכה בהערכה מקצועית. ממצאים סופיים חייבים תמיד להיקבע על ידי מומחי כתב יד מוסמכים.',
+      con_h2:'בקשת סינון ראשוני',
+      con_disc_title:'⚠ קראו זאת לפני השליחה',
+      con_disc_body:'‏HandAuth Pro מספקת אך ורק <strong>סינון אוטומטי ראשוני</strong>. התוצאות הן <strong>אינדיקטיביות ומיועדות לשימוש מיון פנימי בלבד</strong>. הן אינן מהוות ניתוח פורנזי מומחה, אינן קבילות בבית משפט ואינן מחליפות חוות דעת של בודק מסמכים פורנזי מוסמך או גרפולוג.',
+      con_lead:'תארו בקצרה את מצבכם וצרפו או הפנו לקבצי החתימה שלכם. נספק סקירה ראשונית שתסייע לכם להחליט על הצעדים הבאים.',
+      lbl_name:'שם מלא', lbl_org:'ארגון (אופציונלי)', lbl_email:'כתובת האימייל שלכם', lbl_phone:'טלפון (אופציונלי)', lbl_msg:'תיאור קצר של מצבכם',
+      chk_terms:'אני מסכים/ה ל<a href="https://privacyterms.io/view/ZZT4xTsc-E0FgtAUS-K8fS2C" target="_blank" rel="noopener">תנאי השימוש</a>',
+      chk_privacy:'קראתי את <a href="https://privacyterms.io/view/vp0ucvM8-O833vpkn-RCXmYa" target="_blank" rel="noopener">מדיניות הפרטיות</a>',
+      chk_disclaimer:'אני מבין/ה ש-HandAuth Pro מספקת <strong>ניתוח אוטומטי ראשוני בלבד</strong> ושהתוצאות הן אינדיקטיביות בלבד — לא חוות דעת פורנזית מומחה ולא מתאימות כראיה משפטית ללא הערכת מומחה מוסמכת.',
+      btn_send:'שליחה',
+      footer_tagline:'אימות כתב יד ואנליזת חתימות מקצועיים',
+      footer_disc:'⚠ <strong style="color:#d8e2f0;">הצהרה:</strong> HandAuth Pro הינו כלי סינון אוטומטי ראשוני בלבד. כל התוצאות הן אינדיקטיביות ומיועדות למיון פנימי. אלה אינם <strong>חוות דעת פורנזית מומחה</strong>, אינם <strong>קבילים כראיה משפטית</strong> ואינם <strong>מחליפים</strong> בדיקה על ידי בודק מסמכים פורנזי מוסמך או גרפולוג. יש לדרוש תמיד בדיקה מקצועית מוסמכת בעניינים בעלי משמעות משפטית.',
+      footer_copy:'© 2026 HandAuth Pro — כל הזכויות שמורות',
+      footer_dl:'הורדת סקירה לדוגמה',
+      _flag:'🇮🇱', _code:'HE',
     },
 
     nl: {
@@ -3315,13 +3334,13 @@
       ja: 'HandAuth Pro — AIによる予備的署名スクリーニング',
       fr: 'HandAuth Pro — Contrôle préliminaire des signatures par IA',
       it: 'HandAuth Pro — Screening preliminare AI delle firme',
-      cs: 'HandAuth Pro — Předběžné prověření podpisů pomocí AI',
+      he: 'HandAuth Pro — סינון ראשוני של חתימות באמצעות בינה מלאכותית',
       nl: 'HandAuth Pro — Voorlopige AI-handtekeningscreening'
     };
     document.title = titles[lang] || titles.en;
 
     // RTL toggle for Arabic
-    document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+    document.documentElement.dir = (lang === 'ar' || lang === 'he') ? 'rtl' : 'ltr';
   }
 
   // ── Dropdown toggle ──────────────────────────────────────────
